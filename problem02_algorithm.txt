@@ -1,0 +1,6 @@
+Step 1: Start
+Step 2: Ask for all sides
+Step 3: Solve the total length of all sides
+Step 4: Calculating the perimeter
+Step 5: Display the result
+Step 6: End

@@ -1,0 +1,7 @@
+Step 1: Start
+Step 2: Ask for quiz average
+Step 3: Ask for examination score
+Step 4: Ask for project score
+Step 5: Compute weighted average
+Step 6: Display result
+Step 6: End

@@ -1,0 +1,7 @@
+Step 1: Start
+Step 2: Ask price and quantity for item1
+Step 3: Ask price and quantity for item2
+Step 4: Ask price and quantity for item3
+Step 5: Compute the sum = total price + quantity of three items
+Step 6: Display total sum
+Step 7: End

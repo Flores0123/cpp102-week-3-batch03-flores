@@ -1,0 +1,7 @@
+START
+INPUT quiz average
+INPUT examination score
+INPUT project score
+PROCESS weighted average = 25% + 45% + 30%
+DISPLAY sum
+END

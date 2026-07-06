@@ -1,0 +1,7 @@
+START
+INPUT price and quantity of item1
+INPUT price and quantity of item2
+INPUT price and quantity of item3
+PROCESS sum = three total items
+DISPLAY sum
+END

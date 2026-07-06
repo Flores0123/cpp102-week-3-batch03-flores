@@ -1,0 +1,6 @@
+Step 1: Start
+Step 2: Ask for row1 
+Step 3: Ask for column1
+Step 4: Compute the sum = row1 + column1
+Step 5: Display the total sum
+Step 6: End

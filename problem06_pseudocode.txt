@@ -1,0 +1,7 @@
+START
+INPUT fare
+INPUT toll fee
+INPUT fuel cost
+PROCESS sum = fare + toll fee + fuel cost
+DISPLAY sum
+END

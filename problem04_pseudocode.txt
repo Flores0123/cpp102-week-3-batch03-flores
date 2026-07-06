@@ -1,0 +1,6 @@
+START
+INPUT three examination scores
+INPUT total average
+PROCESS sum = three total examinations
+DISPLAY sum
+END

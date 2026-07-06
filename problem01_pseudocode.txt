@@ -1,0 +1,6 @@
+START
+INPUT row1
+INPUT column1
+PROCESS sum = row1 + column1
+DISPLAY sum
+END

@@ -1,0 +1,6 @@
+START
+INPUT all sides
+INPUT the perimeter
+PROCESS sum = all sides
+DISPLAY sum
+END

@@ -1,0 +1,6 @@
+Step 1: Start
+Step 2: Ask for rate per kilometer
+Step 3: Ask for distance traveled
+Step 4: Compute the sum = total fare 
+Step 5: Display the sum
+Step 6: End

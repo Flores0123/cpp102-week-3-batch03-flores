@@ -1,0 +1,7 @@
+Step 1: Start
+Step 2: Ask for fare
+Step 3: Ask for toll fee
+Step 4: Ask for fuel cost
+Step 5: Compute the sum = fare + toll fee + fuel cost
+Step 6: Display total sum
+Step 7: End

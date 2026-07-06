@@ -1,0 +1,6 @@
+START
+INPUT rate per kilometer
+INPUT distance traveled
+PROCESS sum = total fare
+DISPLAY sum
+END

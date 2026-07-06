@@ -1,0 +1,6 @@
+Step 1: Start
+Step 2: Ask for examination scores
+Step 3: Ask for the total average
+Step 4: Compute the sum = total of three scores
+Step 5: Display average
+Step 6: End 
